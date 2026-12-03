@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "observed_utc": "2026-12-03T14:01:56Z",
+  "scope": "Canonical engineering-status reconciliation only",
+  "repository": "THE-BU1LD/Fabric-Induced-Memory",
+  "review_branch": "codex/ryan-fim-license-scanner-20261203",
+  "review_pr": 55,
+  "source_commit": "164f469bec0617749d8e65a1d901e055557f24a1",
+  "source_tree": "ed256cbfce20c14879907d96ac229c3a86b40ccc",
+  "synthetic_merge_commit": "1f70d022da6b32cc834ec78713c1e5c4cb10deea",
+  "synthetic_merge_tree": "ed256cbfce20c14879907d96ac229c3a86b40ccc",
+  "checked_tree_identity_equal": true,
+  "runs": [
+    {
+      "run_id": 47091714733,
+      "job_id": 144202090388,
+      "event": "pull_request",
+      "name": "CI",
+      "conclusion": "success",
+      "checkout": "1f70d022da6b32cc834ec78713c1e5c4cb10deea",
+      "url": "https://github.com/THE-BU1LD/Fabric-Induced-Memory/actions/runs/47091714733",
+      "passed": 196,
+      "skipped": 7,
+      "subtests_passed": 10,
+      "log_excerpts": [
+        "2026-12-03T11:00:59.7649157Z HEAD is now at 1f70d02 Merge 164f469bec0617749d8e65a1d901e055557f24a1 into eb2ee3e7778cd408d49cb98baa33932c6419c03d",
+        "2026-12-03T11:00:59.7793910Z 1f70d022da6b32cc834ec78713c1e5c4cb10deea",
+        "2026-12-03T11:01:37.1571359Z ................................................................. [ 32%]",
+        "2026-12-03T11:01:37.4031063Z ..................................................................... [ 66%]",
+        "2026-12-03T11:01:49.8062784Z ............................................................sssss.ss.    [100%]",
+        "2026-12-03T11:01:49.8065478Z 196 passed, 7 skipped, 10 subtests passed in 15.74s"
+      ]
+    },
+    {
+      "run_id": 47091691329,
+      "job_id": 144202012458,
+      "event": "push",
+      "name": "ITFM-R source checks",
+      "conclusion": "failure",
+      "checkout": "164f469bec0617749d8e65a1d901e055557f24a1",
+      "url": "https://github.com/THE-BU1LD/Fabric-Induced-Memory/actions/runs/47091691329",
+      "engineering_steps": "Format, lint, strict types, unit suite, static frozen-protocol audit succeeded",
+      "types_source_files": 17,
+      "protocol_checks_passed": 11,
+      "protocol_checks_total": 11,
+      "failure_step": "Dependency license scan",
+      "failure_status": "BLOCKED_LICENSE_REVIEW",
+      "receipt_upload": "success",
+      "log_excerpts": [
+        "2026-12-03T11:00:47.1452898Z 164f469bec0617749d8e65a1d901e055557f24a1",
+        "2026-12-03T11:01:20.1293769Z 54 files already formatted",
+        "2026-12-03T11:01:20.1574463Z All checks passed!",
+        "2026-12-03T11:01:30.3609692Z Success: no issues found in 17 source files",
+        "2026-12-03T11:01:36.7475696Z ........................................sss................................................................................. [ 88%]",
+        "2026-12-03T11:01:37.1150793Z ...............s                                                         [100%]",
+        "2026-12-03T11:01:37.7548254Z {\"checks\": {\"causal_controls\": true, \"external_results_labeled\": true, \"frontier_36_values\": true, \"frozen_status\": true, \"material_primary_gate\": true, \"material_secondary_gate\": true, \"multiseed\": true, \"primary_36_cells\": true, \"protected_test_policy\": true, \"source_commits_locked\": true, \"stage_order\": true}, \"passed\": 11, \"status\": \"pass\", \"total\": 11}",
+        "2026-12-03T11:01:39.1390873Z {\"status\": \"BLOCKED_LICENSE_REVIEW\", \"output\": \"results/license-scan.json\"}"
+      ]
+    },
+    {
+      "run_id": 47091714720,
+      "job_id": 144202090100,
+      "event": "pull_request",
+      "name": "ITFM-R source checks",
+      "conclusion": "failure",
+      "checkout": "1f70d022da6b32cc834ec78713c1e5c4cb10deea",
+      "url": "https://github.com/THE-BU1LD/Fabric-Induced-Memory/actions/runs/47091714720",
+      "engineering_steps": "Format, lint, strict types, unit suite, static frozen-protocol audit succeeded",
+      "failure_step": "Dependency license scan",
+      "failure_status": "BLOCKED_LICENSE_REVIEW",
+      "receipt_upload": "success",
+      "log_excerpts": [
+        "2026-12-03T11:00:55.7977777Z HEAD is now at 1f70d02 Merge 164f469bec0617749d8e65a1d901e055557f24a1 into eb2ee3e7778cd408d49cb98baa33932c6419c03d",
+        "2026-12-03T11:00:55.8228187Z 1f70d022da6b32cc834ec78713c1e5c4cb10deea",
+        "2026-12-03T11:01:37.2526753Z 54 files already formatted",
+        "2026-12-03T11:01:37.3044186Z All checks passed!",
+        "2026-12-03T11:01:50.3764836Z Success: no issues found in 17 source files",
+        "2026-12-03T11:01:55.3997951Z ........................................sss................................................................................. [ 88%]",
+        "2026-12-03T11:01:55.7234580Z ...............s                                                         [100%]",
+        "2026-12-03T11:01:56.1569186Z {\"checks\": {\"causal_controls\": true, \"external_results_labeled\": true, \"frontier_36_values\": true, \"frozen_status\": true, \"material_primary_gate\": true, \"material_secondary_gate\": true, \"multiseed\": true, \"primary_36_cells\": true, \"protected_test_policy\": true, \"source_commits_locked\": true, \"stage_order\": true}, \"passed\": 11, \"status\": \"pass\", \"total\": 11}",
+        "2026-12-03T11:01:57.9460695Z {\"status\": \"BLOCKED_LICENSE_REVIEW\", \"output\": \"results/license-scan.json\"}"
+      ]
+    }
+  ],
+  "hosted_license_receipt": {
+    "artifact_id": 15711541954,
+    "run_id": 47091691329,
+    "source_commit": "164f469bec0617749d8e65a1d901e055557f24a1",
+    "archive_sha256": "b3e53ceeddf36052236b53c8d78e5d193f90107b5dbdfc42294a3ffd65783ac8",
+    "archive_downloaded_and_hash_verified": true,
+    "source_path": "license-scan.json",
+    "retained_path": "maintenance/fim_hosted_state_20261203/hosted-license-scan.json",
+    "package_records": 24,
+    "blocked_records": 5,
+    "blocked": [
+      {
+        "License": "UNKNOWN",
+        "Name": "fim-sota",
+        "Version": "0.1.0"
+      },
+      {
+        "License": "UNKNOWN",
+        "Name": "fim-sota",
+        "Version": "0.1.0"
+      },
+      {
+        "License": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "Name": "numpy",
+        "Version": "2.4.4"
+      },
+      {
+        "License": "Mozilla Public License 2.0 (MPL 2.0)",
+        "Name": "pathspec",
+        "Version": "1.1.1"
+      },
+      {
+        "License": "PSF-2.0",
+        "Name": "typing_extensions",
+        "Version": "4.16.0"
+      }
+    ],
+    "packaging": {
+      "version": "26.4",
+      "status": "not blocked"
+    },
+    "prior_inventory_packaging_version": "26.3",
+    "inventory_versions_must_not_be_conflated": true
+  },
+  "held_boundaries": {
+    "allowlist_changed": false,
+    "project_license_selected": false,
+    "source_workflows_changed": false,
+    "scientific_protocols_or_results_changed": false,
+    "protected_40_cell_matrix_executed": false,
+    "workflow_manually_rerun": false,
+    "main_merge": false,
+    "external_submission_or_release": false
+  },
+  "previous_state_fields": {
+    "updated_utc": "2026-10-30T14:52:46.290216+00:00",
+    "latest_engineering_integration": {
+      "date": "2026-10-30",
+      "historical_claim_fields": "Earlier runtime, package and scientific claim fields retain their source-bound meanings. This entry records a narrow CI import/format repair only.",
+      "record": "maintenance/fim_ci_import_20261030/REPORT.md",
+      "scientific_execution_authorized": false,
+      "status": "LOCAL_IMPORT_AND_FORMAT_REPAIR_VALIDATED; INHERITED_LINT_AND_HOSTED_CHECKS_REMAIN"
+    },
+    "next_single_action": "Use the verified portable bundle on an authenticated Kaggle session: inspect actual accelerator/quota/jobs, then run CUDA preflight plus the tiny CUDA test suite. Do not launch the larger development manifest.",
+    "claims": {
+      "IMPLEMENTED": "Causal donor, masked-weight, explicit-arrival, optimizer-binding repairs",
+      "INDEPENDENTLY_REPRODUCED": false,
+      "LOCALLY_TESTED": "52 CPU tensor/runtime tests,23 stdlib controls,one completed smoke and retained-artifact recomputation",
+      "REMOTELY_EXECUTED": "No Kaggle or GitHub Actions execution for this revision",
+      "SCIENTIFICALLY_SUPPORTED": false,
+      "bounded_smoke_interpretation": "Full memory loses to last residual and persistence overall; cold-start error dominates but warm retrieval also loses. No broad efficacy or novelty conclusion."
+    },
+    "blockers": {
+      "engineering": [
+        "Additional baseline/control variants not implemented",
+        "Full per-query cost/per-donor provenance telemetry missing",
+        "Generic unadmitted evaluator can overstate causal claims",
+        "Generic reservoir and learned-key paths not verified",
+        "No mid-evaluation continuation"
+      ],
+      "external_review": [
+        "No independent external reproduction",
+        "No final paper/release/submission readiness"
+      ],
+      "runtime": [
+        "CPU-only environment",
+        "Kaggle unauthenticated; accelerator/quota/jobs not verified",
+        "GitHub Actions billing usage unavailable through connector; no CI execution requested"
+      ],
+      "scientific": [
+        "No defensible new contribution yet",
+        "Strong baseline and equal-history comparisons missing",
+        "No admitted protected protocol, sample-size/uncertainty or practical-effect threshold",
+        "Public data identity, terms and baseline reproduction unresolved"
+      ]
+    }
+  },
+  "metadata_followup_verification": "The commit containing this record changes only state/evidence documentation; existing source-bound hosted results are not relabeled as tests of the later metadata commit."
+}

@@ -15,7 +15,9 @@
       "Full per-query cost/per-donor provenance telemetry missing",
       "Generic unadmitted evaluator can overstate causal claims",
       "Generic reservoir and learned-key paths not verified",
-      "No mid-evaluation continuation"
+      "No mid-evaluation continuation",
+      "Five blocked dependency-license records (four package names); owner disposition unresolved",
+      "Review stack #55 -> #51 -> #50 remains unmerged"
     ],
     "external_review": [
       "No independent external reproduction",
@@ -24,7 +26,7 @@
     "runtime": [
       "CPU-only environment",
       "Kaggle unauthenticated; accelerator/quota/jobs not verified",
-      "GitHub Actions billing usage unavailable through connector; no CI execution requested"
+      "Hosted CPU engineering checks executed on review source 164f469; CUDA, paid allowance and protected scientific execution remain unestablished."
     ],
     "scientific": [
       "No defensible new contribution yet",
@@ -39,7 +41,7 @@
     "IMPLEMENTED": "Causal donor, masked-weight, explicit-arrival, optimizer-binding repairs",
     "INDEPENDENTLY_REPRODUCED": false,
     "LOCALLY_TESTED": "52 CPU tensor/runtime tests,23 stdlib controls,one completed smoke and retained-artifact recomputation",
-    "REMOTELY_EXECUTED": "No Kaggle or GitHub Actions execution for this revision",
+    "REMOTELY_EXECUTED": "Hosted CPU engineering verified on review source 164f469 (and its identical-tree PR merge checkout): root 196 passed, 7 skipped, 10 subtests; successor format/lint/strict types/unit/protocol checks passed. Dependency license scan remains BLOCKED_LICENSE_REVIEW. No new protected scientific evidence.",
     "SCIENTIFICALLY_SUPPORTED": false,
     "bounded_smoke_interpretation": "Full memory loses to last residual and persistence overall; cold-start error dominates but warm retrieval also loses. No broad efficacy or novelty conclusion."
   },
@@ -95,19 +97,36 @@
       "hosted_checks": "Original head has three failing workflows; candidate hosted checks not run",
       "scientific_disposition_changed": false,
       "scientific_runs_started": 0
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Reconcile stale canonical engineering state with already completed hosted checks",
+      "reviewed_head": "164f469bec0617749d8e65a1d901e055557f24a1",
+      "record": "maintenance/fim_hosted_state_20261203/README.md",
+      "evidence": "maintenance/fim_hosted_state_20261203/hosted-verification.json",
+      "hosted_root_ci": "196 passed; 7 skipped; 10 subtests passed",
+      "hosted_successor_engineering": "format, lint, strict types, unit suite and 11/11 protocol checks pass",
+      "hosted_dependency_license_scan": "BLOCKED_LICENSE_REVIEW; 24 package records; 5 blocked rows",
+      "main_merge": false,
+      "scientific_disposition_changed": false,
+      "scientific_runs_started": 0
     }
   ],
   "implementation_commit": "7b9c2af4251248eb155e07ab88ea00cbca46184d",
   "intended_contribution": "Unresolved. Fixed cosine residual regression and causal guards alone do not establish novelty.",
   "latest_engineering_integration": {
-    "date": "2026-10-30",
-    "historical_claim_fields": "Earlier runtime, package and scientific claim fields retain their source-bound meanings. This entry records a narrow CI import/format repair only.",
-    "record": "maintenance/fim_ci_import_20261030/REPORT.md",
+    "date": "2026-12-03",
+    "record": "maintenance/fim_hosted_state_20261203/README.md",
+    "evidence": "maintenance/fim_hosted_state_20261203/hosted-verification.json",
+    "source_commit": "164f469bec0617749d8e65a1d901e055557f24a1",
+    "source_tree": "ed256cbfce20c14879907d96ac229c3a86b40ccc",
+    "status": "HOSTED_ENGINEERING_CHECKS_PASSED; DEPENDENCY_LICENSE_REVIEW_BLOCKED; STACK_UNMERGED",
+    "historical_claim_fields": "Historical source, data, runtime, package and scientific outcomes below retain their original meanings; this entry records the tested scanner/type/import review branch.",
     "scientific_execution_authorized": false,
-    "status": "LOCAL_IMPORT_AND_FORMAT_REPAIR_VALIDATED; INHERITED_LINT_AND_HOSTED_CHECKS_REMAIN"
+    "protected_40_cell_matrix": "HELD_NOT_EXECUTED"
   },
   "next_scientific_decision": "Admit and implement the fixed-budget strong-baseline/equal-history protocol before any added outcome-bearing comparison; a positive result is not a stopping requirement.",
-  "next_single_action": "Use the verified portable bundle on an authenticated Kaggle session: inspect actual accelerator/quota/jobs, then run CUDA preflight plus the tiny CUDA test suite. Do not launch the larger development manifest.",
+  "next_single_action": "Owner review of the four dependency-license dispositions (five retained inventory rows) and the unmerged engineering stack. Keep the allowlist, all protected scientific holds and prior outcomes unchanged; do not start a campaign solely because engineering checks pass.",
   "pipeline_checkpoints": {
     "10_RESEARCH_COMPLETE": false,
     "1_IDEA_READY": "NOT_READY for a new scientific contribution; a baseline-first falsifier is specified",
@@ -146,25 +165,25 @@
     "forecasts": 18,
     "metrics": {
       "base": {
-        "alpha": 0.0,
+        "alpha": 0,
         "test_mse": 0.07254400095649272,
         "test_retrieval_hits": 0,
         "validation_mse": 0.12435465429283205
       },
       "erased": {
-        "alpha": 0.0,
+        "alpha": 0,
         "test_mse": 0.07254400095649272,
         "test_retrieval_hits": 16,
         "validation_mse": 0.12435465429283205
       },
       "last_residual": {
-        "alpha": 1.0,
+        "alpha": 1,
         "test_mse": 0.008063798665607996,
         "test_retrieval_hits": 16,
         "validation_mse": 0.015143435820906612
       },
       "memory": {
-        "alpha": 1.0,
+        "alpha": 1,
         "test_mse": 0.00835317594033442,
         "test_retrieval_hits": 16,
         "validation_mse": 0.0176957085069783
@@ -174,7 +193,7 @@
         "validation_mse": 0.0011653442871690219
       },
       "spatial_mean": {
-        "alpha": 1.0,
+        "alpha": 1,
         "test_mse": 0.07252514875905165,
         "test_retrieval_hits": 16,
         "validation_mse": 0.12430143938969292
@@ -189,7 +208,7 @@
   },
   "schema_version": 1,
   "source_sha256": "601db1e7acc5be34d20e1913225b3e9ec6d108a36dfdda8b73f2307e6d461291",
-  "updated_utc": "2026-10-30T14:52:46.290216+00:00",
+  "updated_utc": "2026-12-03T14:01:56Z",
   "version_lines": [
     {
       "reference": "RESEARCH_TRUTH.md",
