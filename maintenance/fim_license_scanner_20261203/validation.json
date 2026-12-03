@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-03",
+  "base_commit": "eb2ee3e7778cd408d49cb98baa33932c6419c03d",
+  "base_pr": 51,
+  "base_branch": "codex/fim-import-ci-repair-20261030",
+  "target_branch": "codex/ryan-fim-license-scanner-20261203",
+  "scope": "Scanner classification and failure receipts only; no policy or scientific execution changes",
+  "focused_test_methods": 18,
+  "focused_test_exit_code": 0,
+  "baseline_test_exit_code": 1,
+  "baseline_summary": "FAILED (failures=23, errors=15)",
+  "prepared_patch_incremental_baseline": "6 added methods: FAILED (failures=8, errors=5)",
+  "python": "3.12.16",
+  "ruff": "0.17.0",
+  "lint": "PASS",
+  "format": "PASS",
+  "allowlist_unchanged": true,
+  "actual_prior_locked_inventory_replayed": true,
+  "fresh_environment_scan": false,
+  "full_torch_suite_run_locally": false,
+  "scientific_campaign_ran": false,
+  "source_sha256": {
+    "successor/itfm_v2/scripts/scan_licenses.py": "85c3356ddb6cc4643918d97069f2d6bf4f5147875868858269ce14fb34de0ab2",
+    "successor/itfm_v2/tests/test_license_scan.py": "2e9a0b3a2088639624a17169eb47397ed313589995951f9f0c142c503d1bace0",
+    "successor/itfm_v2/tests/test_license_scanner_failures.py": "694e4d6986ba4d88b1f093a4608f66369079439cbc744fdf12723401a8d1d9d1"
+  },
+  "remaining_boundary": [
+    "Project license and blocked license dispositions require owner review.",
+    "This draft is stacked on PR51 and PR50, which remain unmerged.",
+    "The protected scientific matrix remains held.",
+    "The exact-head hosted checks are separate from the local scanner regressions."
+  ],
+  "independent_review_finding": "Reject overflowed JSON exponents (e.g. 1e400) before they can become Infinity in a successful receipt; finite metadata is retained."
+}
