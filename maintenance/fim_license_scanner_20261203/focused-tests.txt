@@ -1,0 +1,23 @@
+test_approved_combinations_are_allowed (test_license_scan.LicenseScanTests.test_approved_combinations_are_allowed) ... ok
+test_empty_inventory_is_not_a_pass (test_license_scan.LicenseScanTests.test_empty_inventory_is_not_a_pass) ... ok
+test_existing_allowed_labels_remain_allowed (test_license_scan.LicenseScanTests.test_existing_allowed_labels_remain_allowed) ... ok
+test_existing_packaging_expression_is_allowed (test_license_scan.LicenseScanTests.test_existing_packaging_expression_is_allowed) ... ok
+test_invalid_expression_stays_blocked (test_license_scan.LicenseScanTests.test_invalid_expression_stays_blocked) ... ok
+test_invalid_inventory_is_reported_without_a_traceback (test_license_scan.LicenseScanTests.test_invalid_inventory_is_reported_without_a_traceback) ... ok
+test_malformed_records_are_not_accepted (test_license_scan.LicenseScanTests.test_malformed_records_are_not_accepted) ... ok
+test_missing_license_stays_blocked (test_license_scan.LicenseScanTests.test_missing_license_stays_blocked) ... ok
+test_non_string_license_stays_blocked (test_license_scan.LicenseScanTests.test_non_string_license_stays_blocked) ... ok
+test_recorded_blockers_remain_and_duplicates_are_retained (test_license_scan.LicenseScanTests.test_recorded_blockers_remain_and_duplicates_are_retained) ... ok
+test_scanner_failure_still_blocks (test_license_scan.LicenseScanTests.test_scanner_failure_still_blocks) ... ok
+test_unknown_or_unapproved_alternative_stays_blocked (test_license_scan.LicenseScanTests.test_unknown_or_unapproved_alternative_stays_blocked) ... ok
+test_deeply_nested_json_produces_blocked_receipt (test_license_scanner_failures.ScannerFailureTests.test_deeply_nested_json_produces_blocked_receipt) ... ok
+test_duplicate_json_fields_cannot_hide_unapproved_license (test_license_scanner_failures.ScannerFailureTests.test_duplicate_json_fields_cannot_hide_unapproved_license) ... ok
+test_finite_metadata_numbers_remain_supported (test_license_scanner_failures.ScannerFailureTests.test_finite_metadata_numbers_remain_supported) ... ok
+test_nonfinite_json_numbers_produce_blocked_receipt (test_license_scanner_failures.ScannerFailureTests.test_nonfinite_json_numbers_produce_blocked_receipt) ... ok
+test_process_failures_replace_previous_pass (test_license_scanner_failures.ScannerFailureTests.test_process_failures_replace_previous_pass) ... ok
+test_scanner_process_is_bounded (test_license_scanner_failures.ScannerFailureTests.test_scanner_process_is_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.085s
+
+OK

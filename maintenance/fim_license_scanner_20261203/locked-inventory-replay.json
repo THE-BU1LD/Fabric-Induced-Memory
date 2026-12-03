@@ -1,0 +1,48 @@
+{
+  "base_commit": "eb2ee3e7778cd408d49cb98baa33932c6419c03d",
+  "prior_archive_sha256": "c01896ac1dde6d642260ca6c53b21c2ca6907d808956b3b093b17944857903f2",
+  "source_inventory_sha256": "e1af6381a4e72da1ea83a4ff679c99ae28db31fed64d1b4b66baa8109515bec4",
+  "package_count": 24,
+  "original_status": "BLOCKED_LICENSE_REVIEW",
+  "candidate_status": "BLOCKED_LICENSE_REVIEW",
+  "original_blocked_count": 6,
+  "candidate_blocked_count": 5,
+  "resolved_records": [
+    {
+      "License": "Apache-2.0 OR BSD-2-Clause",
+      "Name": "packaging",
+      "Version": "26.3"
+    }
+  ],
+  "remaining_records": [
+    {
+      "License": "UNKNOWN",
+      "Name": "fim-sota",
+      "Version": "0.1.0"
+    },
+    {
+      "License": "UNKNOWN",
+      "Name": "fim-sota",
+      "Version": "0.1.0"
+    },
+    {
+      "License": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "Name": "numpy",
+      "Version": "2.4.4"
+    },
+    {
+      "License": "Mozilla Public License 2.0 (MPL 2.0)",
+      "Name": "pathspec",
+      "Version": "1.1.1"
+    },
+    {
+      "License": "PSF-2.0",
+      "Name": "typing_extensions",
+      "Version": "4.16.0"
+    }
+  ],
+  "allowlist_unchanged": true,
+  "inventory_replayed": true,
+  "new_environment_scanned": false,
+  "python": "3.12.16"
+}
