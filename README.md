@@ -1,5 +1,7 @@
 # Kaggle engineering preparation — 16 October 2026
 
+[Computational overview and recorded source provenance](COMPUTATIONAL_GUIDE.md)
+
 The maintained `fim-sota` CLI now has a bounded engineering path for training,
 checkpoint recovery, causal tensor-memory evaluation, finite campaigns and
 artifact export. Start with [the handoff](successor/itfm_v2/kaggle/HANDOFF.md)
