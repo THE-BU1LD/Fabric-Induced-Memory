@@ -1,26 +1,14 @@
 # Fabric-Induced Memory (FIM)
 
-A Python/PyTorch research framework for studying structured latent memory in sequence models: trace storage, retrieval, salience, dynamical operators and long-horizon forecasting.
+FIM explores whether a neural model can retain useful information from earlier states through a structured memory bank. It includes trace retrieval, numerical dynamics and forecasting experiments.
 
-## Quick start
-
-In a fresh Python virtual environment:
+## Run the tests
 
 ```bash
 python -m pip install -e . pytest
 python -m pytest -q
 ```
 
-These tests check the implementation. They do not launch the held scientific campaign or establish forecasting efficacy.
+[Model](fim/models/fim_model.py) · [Memory](fim/memory/) · [Dynamics](fim/core/) · [Experiments](fim_experiments/)
 
-## Explore the code
-
-- [Model](fim/models/fim_model.py)
-- [Dynamics and integration](fim/core/)
-- [Memory and retrieval](fim/memory/)
-- [Experiment runner](fim_experiments/)
-- [Source history and computational guide](COMPUTATIONAL_GUIDE.md)
-
-## Research status
-
-The prior shared-minibatch study is historical; the trajectory-isolated confirmatory protocol remains separate. Read [research truth](RESEARCH_TRUTH.md) before interpreting results. [Full project reference](PROJECT_REFERENCE.md)
+The initial experiments had mixed results and the historical shared-memory study has limitations. See [research results](RESEARCH_TRUTH.md), [development history](COMPUTATIONAL_GUIDE.md) and [detailed documentation](PROJECT_REFERENCE.md).
