@@ -26,6 +26,6 @@ Canonical Python/PyTorch implementation of a structured latent memory system, in
 Use RESEARCH_TRUTH.md and the frozen protocol. The historical archive is not independent evidence; the 40-cell trajectory-isolated protocol is not a completed result. No scientific experiment was run during this maintenance pass.
 
 ## Maintenance verification (2026-12-11)
-Prior pinned CI run 44521787430 completed successfully. New radial-spectrum candidate received syntax checking and an independent NumPy witness; PyTorch regression execution is pending.
+Prior pinned CI run 44521787430 completed successfully. New radial-spectrum candidate received syntax checking and an independent NumPy witness; The subsequent exact-head [CI](https://github.com/THE-BU1LD/Fabric-Induced-Memory/actions/runs/48758161743) and [repository tests](https://github.com/THE-BU1LD/Fabric-Induced-Memory/actions/runs/48758161772) passed; the protected scientific job was skipped. PR #56 was merged.
 
 This navigation document and any new maintenance changes dated 2026-12-11 were prepared with AI assistance. They are not evidence of pre-existing human programming contributions; the pinned source history above can be inspected independently.
