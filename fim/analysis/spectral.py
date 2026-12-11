@@ -16,11 +16,10 @@ def radial_spectrum(tensor: torch.Tensor) -> torch.Tensor:
     """
     if tensor.ndim < 2:
         raise ValueError("tensor must be at least 2D")
-    spatial = tensor
-    if tensor.ndim > 2:
-        spatial = tensor.flatten(start_dim=0, end_dim=-3) if tensor.ndim > 3 else tensor
-    # use last two dims
+    # Use the last two dimensions without copying the leading dimensions.
     h, w = tensor.shape[-2], tensor.shape[-1]
+    if h == 0 or w == 0:
+        raise ValueError("spatial dimensions must be nonempty")
     freq = torch.fft.fftn(tensor, dim=(-2, -1))
     energy = torch.abs(freq) ** 2
 
@@ -28,15 +27,22 @@ def radial_spectrum(tensor: torch.Tensor) -> torch.Tensor:
     xx = torch.fft.fftfreq(w, d=1.0, device=tensor.device)[None, :]
     rr = torch.sqrt(yy**2 + xx**2)
 
-    bins = torch.linspace(0.0, rr.max().item() + 1e-8, steps=min(h, w) // 2 + 1, device=tensor.device)
+    shell_count = max(1, min(h, w) // 2)
+    bins = torch.linspace(
+        0.0, rr.max().item(), steps=shell_count + 1,
+        device=rr.device, dtype=rr.dtype,
+    )
     shell_vals = []
     flat_energy = energy.mean(dim=tuple(range(energy.ndim - 2))) if energy.ndim > 2 else energy
-    for lo, hi in zip(bins[:-1], bins[1:]):
-        mask = (rr >= lo) & (rr < hi)
+    for index, (lo, hi) in enumerate(zip(bins[:-1], bins[1:])):
+        # The final shell includes the upper endpoint, even when the frequency
+        # grid has zero radius (1 x 1) or a rounded Nyquist corner.
+        upper = rr <= hi if index == shell_count - 1 else rr < hi
+        mask = (rr >= lo) & upper
         if mask.any():
             shell_vals.append(flat_energy[mask].mean())
         else:
-            shell_vals.append(torch.tensor(0.0, device=tensor.device, dtype=tensor.dtype))
+            shell_vals.append(flat_energy.new_zeros(()))
     return torch.stack(shell_vals)
 
 
